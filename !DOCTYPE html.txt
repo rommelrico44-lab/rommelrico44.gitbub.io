@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Name | Virtual Assistant</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+header {
+  background: #1f2937;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 40px;
+}
+
+header p {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #3b82f6;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #1f2937;
+  text-align: center;
+}
+
+.services, .portfolio {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+footer {
+  background: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Your Name</h1>
+  <p>Professional Virtual Assistant | Helping Businesses Stay Organized & Productive</p>
+  <a href="#contact" class="btn">Hire Me</a>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>
+    I am a detail-oriented Virtual Assistant with experience in administrative support,
+    email management, customer service, and social media coordination. 
+    My goal is to help entrepreneurs and businesses streamline operations and save time.
+  </p>
+</section>
+
+<section>
+  <h2>My Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Administrative Support</h3>
+      <p>Email management, calendar scheduling, file organization.</p>
+    </div>
+    <div class="card">
+      <h3>Social Media Management</h3>
+      <p>Content scheduling, engagement, basic graphic design.</p>
+    </div>
+    <div class="card">
+      <h3>Customer Support</h3>
+      <p>Email handling, live chat support, CRM updates.</p>
+    </div>
+    <div class="card">
+      <h3>Research & Data Entry</h3>
+      <p>Lead generation, market research, data organization.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Portfolio</h2>
+  <div class="portfolio">
+    <div class="card">
+      <h3>Email Organization Project</h3>
+      <p>Reduced inbox clutter by 60% for a business coach.</p>
+    </div>
+    <div class="card">
+      <h3>Social Media Growth</h3>
+      <p>Helped grow Instagram engagement by 35% in 3 months.</p>
+    </div>
+    <div class="card">
+      <h3>Lead Generation</h3>
+      <p>Created targeted lead lists for real estate client.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p>Email: yourname@email.com</p>
+  <p>Phone/WhatsApp: +123456789</p>
+</section>
+
+<footer>
+  <p>© 2026 Your Name | Virtual Assistant</p>
+</footer>
+
+</body>
+</html>
